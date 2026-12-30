@@ -1,4 +1,4 @@
-# ChalkDog privacy policy
+# Privacy Policy
 
 _Last updated: December 29, 2026_
 
