@@ -1,5 +1,7 @@
 # chalkdog-docs
 
+**Spread picks with friends.** Pick NFL games against the spread and compete with your friends. No money involved.
+
 Public pages for the ChalkDog iOS app, hosted with GitHub Pages. The App Store
 requires a privacy policy and a support page. The app links to both from Profile → Settings.
 
@@ -11,8 +13,8 @@ requires a privacy policy and a support page. The app links to both from Profile
 
 ## Editing
 
-- Pages are Markdown. GitHub Pages builds them with Jekyll and the
-  `jekyll-theme-minimal` theme (see `_config.yaml`); a push to `main` goes live
+- Pages are Markdown. GitHub Pages builds them with Jekyll and its plain
+  `jekyll-theme-primer` theme (see `_config.yaml`); a push to `main` goes live
   in a minute or two.
 - Links between pages use the `.md` file name (`[Support](support.md)`); GitHub
   rewrites them to the page addresses.

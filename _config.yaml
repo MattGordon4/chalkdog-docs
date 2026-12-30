@@ -1,5 +1,5 @@
 title: ChalkDog
-description: Pick NFL games against the spread with your friends.
-theme: jekyll-theme-minimal
+description: Pick NFL games against the spread and compete with your friends.
+theme: jekyll-theme-primer
 exclude:
   - README.md

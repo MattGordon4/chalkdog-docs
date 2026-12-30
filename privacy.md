@@ -2,7 +2,9 @@
 
 _Last updated: December 29, 2026_
 
-ChalkDog is a free app for picking NFL games against the spread with friends. No money is involved. This policy explains what the app stores and why.
+**Spread picks with friends.** Pick NFL games against the spread and compete with your friends. No money involved.
+
+This policy explains what the app stores and why.
 
 ## What we store
 - **Your account.** You sign in with Apple. We don't ask Apple for your name or email address, so we get only the anonymous account ID that Sign in with Apple gives every app.
@@ -22,10 +24,10 @@ ChalkDog is a free app for picking NFL games against the spread with friends. No
 
 ## Services we use
 - **Supabase** hosts the database and sign-in.
-- **The Odds API**, **nflverse** and **Highlightly** provide schedules, lines, and scores. They receive no information about you.
+- **The Odds API**, **nflverse**, and **Highlightly** provide schedules, lines, and scores. They receive no information about you.
 
 ## Deleting your data
-Delete your account any time in Profile → Settings → Delete account. That permanently removes your profile, picks and pool memberships. Pools you own pass to the member who joined longest ago.
+Delete your account any time in Profile → Settings → Delete account. It permanently removes your profile, picks, and pool history. Pools you own pass to the member who joined longest ago.
 
 ## Contact
-Questions: ChalkDogSupport@gmail.com
+Questions: [ChalkDogSupport@gmail.com](mailto:ChalkDogSupport@gmail.com)
