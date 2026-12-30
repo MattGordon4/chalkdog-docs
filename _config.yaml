@@ -1,0 +1,5 @@
+title: ChalkDog
+description: Pick NFL games against the spread with your friends.
+theme: jekyll-theme-minimal
+exclude:
+  - README.md
